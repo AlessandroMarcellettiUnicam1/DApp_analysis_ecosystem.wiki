@@ -1,7 +1,6 @@
 The Real-Time Compliance page implements **CODA** (*Compliance mOnitoring for Decentralized Applications*): continuous monitoring of transactions produced by selected smart contracts, evaluation of user-defined **CoBlock** rules, and incremental update of the compliance state of the affected traces.
 
 Open the page from the sidebar under **Analysis → Real Time Compliance**  
-(route: `/data-analysis/real-time-compliance`).
 
 The stack must be running (Backend, Frontend, CoBlockly backend, MongoDB, Redis, and the baseline worker). See the root [README](https://github.com/AlessandroMarcellettiUnicam1/DApp_analysis_ecosystem/blob/main/README.md) for configuration.
 

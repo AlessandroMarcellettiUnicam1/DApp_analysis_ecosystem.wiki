@@ -69,12 +69,16 @@ Only transactions involving these contracts (in confirmed blocks) are extracted 
 
 ## 4. Start live monitoring and inspect results
 
-![Live monitor controls and results](PLACEHOLDER_SCREENSHOT_LIVE_RESULTS.png)
+<img width="565" height="723" alt="image" src="https://github.com/user-attachments/assets/26a44c20-32fc-4305-8307-3ca248ac52b5" />
 
-1. **START LIVE MONITOR**: starts the session. The backend listens for new confirmed blocks, extracts matching transactions, updates the affected XES traces, and evaluates the CoBlock rules.
+1. **START LIVE MONITOR**: starts the session. The backend listens for new confirmed blocks, extracts matching transactions involving the monitored contracts, updates the affected XES traces, and evaluates the CoBlock rules. While monitoring is active the button is disabled.
 2. **STOP MONITOR**: stops the live session.
-3. **Live results area**: for each rule, shows how many traces fall into each verification state and lists the processed traces for the current step (typically after a confirmed block is processed).
-4. **Playback** (optional): switch from live view to step-by-step history of already processed blocks (`Previous Step` / `Next Step` / jump to a step), then return to live mode.
+3. **ENTER PLAYBACK**: switches from the live view to a step-by-step history of already processed blocks (`Previous Step` / `Next Step`, or jump to a specific step). Use **BACK TO LIVE** to return to the latest live result.
+4. **Per-rule result panels**: each configured rule is shown in its own panel, with:
+   - the **rule text** (e.g. `txEndFunction(function == supply) end`);
+   - the current **step** and the related **Confirmed Block** (`Block_<number>`);
+   - five counters for the verification states: **COMPLIANT**, **TEMP COMPLIANT**, **TEMP NON-COMPL**, **NON-COMPLIANT**, and **IGNORED**;
+   - the **Processed Traces** list for that step, where each entry shows the **Case ID** and its status label (for example *Temporarily Non-Compliant* or *Temporarily Compliant*). Expanding a Case ID shows the associated trace payload.
 
 ### Verification states
 
